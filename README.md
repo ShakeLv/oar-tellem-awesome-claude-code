@@ -255,6 +255,7 @@ export OPENROUTER_API_KEY="your_key"
 
 - **[Warp](https://www.warp.dev/)** - AI-powered terminal
 - **[Fig](https://fig.io/)** - Terminal autocomplete
+- **[Open Agent Relay](https://github.com/ShakespeareLabs/open-agent-relay)** - Share bounded local Claude Code capabilities with teammates and agents over a trusted LAN
 - **[Starship](https://starship.rs/)** - Shell prompt
 
 ---
